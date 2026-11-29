@@ -13,23 +13,23 @@ class Okfs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.37/okfs-0.1.0-pre.37-aarch64-apple-darwin.tar.gz"
-      sha256 "c2bf44303356cd1b5bd6301373e04f3faeacaac6f7b87320f87766c76db8855a"
+      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.38/okfs-0.1.0-pre.38-aarch64-apple-darwin.tar.gz"
+      sha256 "01682216ada3ef77fa6d02388d65b861c6566745008a4eded27d3968cd0770af"
     end
     on_intel do
-      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.37/okfs-0.1.0-pre.37-x86_64-apple-darwin.tar.gz"
-      sha256 "a08ae58779c3c2a5df11c9801e98bbaed47e8638aef64a96f41838b76abdddb0"
+      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.38/okfs-0.1.0-pre.38-x86_64-apple-darwin.tar.gz"
+      sha256 "2dd0efa79c41cd2a9351bcbca9a78e19aa03915de71a8106828162039da69f51"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.37/okfs-0.1.0-pre.37-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "aff98b1db9b3855a42e3c6ca0c187e370853575c24816ac385fc91904ec89f13"
+      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.38/okfs-0.1.0-pre.38-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "68f09d6422c95400fff31c944d78e1e6729881187b4e03f9fea8be0386b78676"
     end
     on_intel do
-      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.37/okfs-0.1.0-pre.37-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "558cec8961ce2a9e0d6ccd261eee2afa183b941174bd5fb5f421b7e85c0e9e4e"
+      url "https://github.com/jrnxf/okfs/releases/download/v0.1.0-pre.38/okfs-0.1.0-pre.38-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "594de70c65d776b9b75f3bece96723a1b4822869cd4dd062faa5809ce684b2cd"
     end
   end
 
