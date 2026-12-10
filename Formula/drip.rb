@@ -1,8 +1,8 @@
 class Drip < Formula
   desc "Scriptable notifications from the Mac notch"
   homepage "https://github.com/jrnxf/drip"
-  url "https://github.com/jrnxf/drip/releases/download/v0.1.0/drip-0.1.0-universal-apple-darwin.tar.gz"
-  sha256 "36c9593b26efeeb49dca6e9890cf204945c863527d870435df32fb3cd7a41844"
+  url "https://github.com/jrnxf/drip/releases/download/v0.2.0/drip-0.2.0-universal-apple-darwin.tar.gz"
+  sha256 "45f51e2cd16f2bda487b4b4ca9863fe1945db75f1f5a95a30e4ad44978277378"
   license "MIT"
   head "https://github.com/jrnxf/drip.git", branch: "main"
 
