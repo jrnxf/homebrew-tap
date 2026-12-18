@@ -1,8 +1,8 @@
 class Vxr < Formula
   desc "Fast voxel scene editor for macOS, with an MCP server for coding agents"
   homepage "https://github.com/jrnxf/vxr"
-  url "https://github.com/jrnxf/vxr/releases/download/v0.1.0-pre.35/vxr-0.1.0-pre.35-universal-apple-darwin.tar.gz"
-  sha256 "ed83bb78468eeab3ddf9536042b4632d14671ea6193720658e73cb77ce4965dc"
+  url "https://github.com/jrnxf/vxr/releases/download/v0.1.0-pre.36/vxr-0.1.0-pre.36-universal-apple-darwin.tar.gz"
+  sha256 "c45e102130022d22074d3adc180255971598ed7b5033a916a5bc621724329d9a"
 
   head do
     url "https://github.com/jrnxf/vxr.git", branch: "main"
